@@ -1,2 +1,2 @@
-# clash
+# Clash
 Catholic Linux Awesome Shell
