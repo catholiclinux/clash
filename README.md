@@ -1,7 +1,6 @@
-# Clash
-Catholic Linux Awesome Shell
+# CLASH: Catholic Linux Awesome Shell
 
-Clash is a set of scripts to make the use of the terminal less intimidating and quicker.
+CLASH is a set of scripts to make the use of the terminal less intimidating and quicker.
 
 <details> <!-- Start of installation guide -->
 <summary><h2>Installation guide</h2></summary>
